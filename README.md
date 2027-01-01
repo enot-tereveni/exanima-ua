@@ -1,8 +1,10 @@
 # Українізатор Exanima
 
+![Exanima](https://necro-raccoon.github.io/img/exanima-wide.jpg)
+
 Похмурі підземелля й бої за законами фізики: удар має вагу, обладунок — інерцію, а помилка — наслідки.
 
-## [Завантажити 1.0](https://github.com/Necro-raccoon/necro-raccoon.github.io/releases/download/exanima-1.0/UA_exanima_1.0.zip) (5,1 МБ)
+## [Завантажити 1.0](https://github.com/enot-tereveni/exanima-ua/releases/latest/download/UA_exanima.zip) (5,1 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/exanima.html).
 
