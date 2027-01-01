@@ -4,7 +4,7 @@
 
 Похмурі підземелля й бої за законами фізики: удар має вагу, обладунок — інерцію, а помилка — наслідки.
 
-## [Завантажити 1.0](https://github.com/enot-tereveni/exanima-ua/releases/latest/download/UA_exanima.zip) (5,1 МБ)
+## [Завантажити 1.1](https://github.com/enot-tereveni/exanima-ua/releases/latest/download/UA_exanima.zip) (5,1 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/exanima.html).
 
@@ -19,6 +19,8 @@
 1. Закрийте гру й розпакуйте весь архів у будь-яку теку.
 2. Запустіть `Install_UA.bat`. Гру в стандартній теці Steam він знайде сам, інакше попросить показати, де вона лежить.
 3. У грі: Українська вмикається сама, після встановлення нічого перемикати не треба.
+
+Linux і Steam Deck: у режимі робочого столу запустіть `Install_UA_Linux.sh` із того самого архіву.
 
 Прибрати переклад: `Uninstall_UA.bat`.
 
